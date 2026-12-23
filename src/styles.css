@@ -1,0 +1,26 @@
+:root{--bg:#eef2f7;--card:#fff;--ink:#14213d;--mute:#5b6677;--line:#c9d3e0;--acc:#f2b705;--ok:#1f8a4c;--bad:#c0392b;--soft:#e4ebf5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:900px;margin:0 auto;padding:16px}
+h1{font-size:26px;margin:0}h2{font-size:18px;margin:0 0 10px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:14px}
+.login{max-width:380px;margin:10vh auto;display:flex;flex-direction:column;gap:10px}
+.tabs{display:flex;gap:6px;overflow-x:auto;margin-bottom:14px}
+button,select,input{font:inherit;color:var(--ink)}
+.tab,.btn{border:1.5px solid var(--ink);background:var(--card);padding:7px 13px;border-radius:6px;cursor:pointer;white-space:nowrap}
+.tab.on,.btn.pri{background:var(--ink);color:#fff}
+.btn.acc{background:var(--acc);border-color:var(--acc);font-weight:600}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+.link{background:none;border:0;color:var(--ink);text-decoration:underline;cursor:pointer}
+input,select{background:#fff;border:1.5px solid var(--line);border-radius:6px;padding:7px 9px;max-width:100%}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:8px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border:1px solid var(--line);padding:6px 9px;text-align:left}
+th{background:var(--soft)}td.c,th.c{text-align:center}
+.p{color:var(--ok);font-weight:700}.a{color:var(--bad);font-weight:700}
+.code{font-size:44px;font-weight:800;letter-spacing:6px;background:var(--acc);border-radius:8px;padding:6px 16px;display:inline-block}
+.mute{color:var(--mute);font-size:13px}
+.toast{position:sticky;bottom:10px;background:var(--ink);color:#fff;padding:10px 14px;border-radius:8px}
+.tag{background:var(--soft);border-radius:4px;padding:1px 8px;font-size:13px}
